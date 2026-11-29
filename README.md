@@ -1,4 +1,4 @@
-# OR Intelligence
+# MIBDA'
 
 **Laparoscopic instrument detection → clickable instrument timeline for surgical education.**
 Computer Vision Final Project · Version **v1.0.0** (submitted 25 Nov 2026)
